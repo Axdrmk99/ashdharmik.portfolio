@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ashdharmik A (axdrmk) — Personal Portfolio. BCA Student & Cybersecurity Learner from Kerala, India.">
+    <meta name="author" content="Ashdharmik A">
+    <meta name="theme-color" content="#060608">
+    <title>ASHDHARMIK .A // ARCHIVE_V5</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">
+
+    <!-- [1] CINEMATIC VHS / TERMINAL BOOT CURTAIN -->
+    <div id="loader-curtain" aria-hidden="true">
+        <div class="loader-shell">
+            <div class="loader-head">
+                <span class="l-meta"><i class="rec-dot"></i> REC // ARCHIVE_V5</span>
+                <span class="l-meta" id="loader-date">DEC_2026</span>
+            </div>
+
+            <div class="loader-core">
+                <svg class="loader-sigil" viewBox="0 0 120 120" fill="none">
+                    <path class="sigil-track" d="M24 96 L60 22 L96 96 M40 66 L80 66" />
+                    <path class="sigil-draw" d="M24 96 L60 22 L96 96 M40 66 L80 66" />
+                </svg>
+                <div class="loader-console">
+                    <div id="loader-stream"></div>
+                </div>
+            </div>
+
+            <div class="loader-foot">
+                <div class="loader-bar-wrap">
+                    <div class="loader-bar-label">
+                        <span>SYNCING_PROFILE</span>
+                        <span id="loader-pct">000%</span>
+                    </div>
+                    <div class="loader-track">
+                        <div class="loader-fill" id="loader-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- [2] DESKTOP DUAL-LAYER MAGNETIC CURSOR -->
+    <div class="cursor-layer" aria-hidden="true">
+        <div class="cursor-dot" id="cursor-dot"></div>
+        <div class="cursor-ring" id="cursor-ring"></div>
+    </div>
+
+    <!-- [3] RETRO ANALOG SCANLINE + SCROLL LINE -->
+    <div class="vhs-scanlines" aria-hidden="true"></div>
+    <div class="scroll-meter" id="scroll-meter" aria-hidden="true"></div>
+
+    <!-- [4] HUD NAVIGATION -->
+    <header class="hud-header" id="hud-header">
+        <div class="hud-inner">
+            <a href="#home" class="hud-brand magnetic">
+                <span class="brand-main">ASH/D<span class="brand-dot">.A</span></span>
+                <span class="brand-sub">AXDRMK // PORTFOLIO</span>
+            </a>
+
+            <div class="hud-center">
+                <div class="signal-pill">
+                    <span class="signal-orb"></span>
+                    <span>KERALA_IN // LIVE</span>
+                </div>
+                <div class="hud-clock" id="hud-clock">00:00:00</div>
+            </div>
+
+            <nav class="hud-nav" aria-label="Primary">
+                <a href="#background" class="hud-link" data-scramble="BACKGROUND"><span>01</span> BACKGROUND</a>
+                <a href="#projects" class="hud-link" data-scramble="PROJECTS"><span>02</span> PROJECTS</a>
+                <a href="#toolkit" class="hud-link" data-scramble="TOOLKIT"><span>03</span> TOOLKIT</a>
+                <a href="#links" class="hud-cta magnetic">CONNECT_</a>
+            </nav>
+
+            <button type="button" class="hud-burger" id="hud-burger" aria-label="Toggle Menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MOBILE FULLSCREEN DRAWER -->
+    <div class="mobile-overlay" id="mobile-overlay" aria-hidden="true">
+        <nav class="mobile-links">
+            <a href="#background" class="m-nav-item"><span>01</span> BACKGROUND</a>
+            <a href="#projects" class="m-nav-item"><span>02</span> PROJECTS</a>
+            <a href="#toolkit" class="m-nav-item"><span>03</span> TOOLKIT</a>
+            <a href="#links" class="m-nav-item"><span>04</span> CONNECT</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- [5] CINEMATIC HERO SECTOR -->
+        <section class="hero" id="home">
+            <div class="hero-bg-glow" aria-hidden="true"></div>
+            <div class="wrap hero-wrap">
+                <div class="hero-stack">
+                    <div class="mask-line">
+                        <span class="hero-kicker hero-anim">CYBERSECURITY LEARNER &amp; BCA STUDENT</span>
+                    </div>
+                    <div class="mask-line">
+                        <h1 class="hero-title hero-anim glitch-text" data-text="ASHDHARMIK">ASHDHARMIK</h1>
+                    </div>
+                    <div class="mask-line">
+                        <span class="hero-title hero-title-outline hero-anim">A<span class="accent-period">.</span></span>
+                    </div>
+                </div>
+
+                <div class="hero-lower hero-fade">
+                    <p class="hero-desc">
+                        First-year BCA student at <strong>IHRD CAS Nadapuram</strong> with offensive security training from <strong>Offenso Hackers Academy, Calicut</strong>. Exploring Linux, security labs, and shipping practical college web projects using AI-assisted workflows.
+                    </p>
+
+                    <div class="hero-btns">
+                        <a href="#projects" class="btn-solid magnetic">
+                            <span>EXPLORE_PROJECTS</span>
+                            <span class="btn-arrow">&#8599;</span>
+                        </a>
+                        <a href="#background" class="btn-outline magnetic">
+                            <span>VIEW_PROFILE</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-scroll hero-fade" aria-hidden="true">
+                    <div class="scroll-rail"></div>
+                    <span>SCROLL_DOWN</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- [6] SECTION 01: BACKGROUND & EDUCATION -->
+        <section class="section" id="background">
+            <div class="wrap">
+                <div class="sec-head reveal-up">
+                    <span class="sec-tag">// 01_BACKGROUND</span>
+                    <h2 class="sec-title">EDUCATION &amp; TRAINING</h2>
+                </div>
+
+                <div class="edu-grid">
+                    <article class="glass-card edu-primary tilt-card reveal-up">
+                        <div class="card-spotlight" aria-hidden="true"></div>
+                        <div class="card-top-row">
+                            <span class="c-tag">SECURITY_TRAINING</span>
+                            <span class="c-loc">CALICUT // KERALA</span>
+                        </div>
+                        <h3>OFFENSO HACKERS ACADEMY</h3>
+                        <p>
+                            Completed offensive security training focused on network enumeration, web vulnerability testing, Kali Linux workflows, and hands-on exploitation methodology.
+                        </p>
+                        <div class="card-chip-row">
+                            <span>OFFENSIVE OPS</span>
+                            <span>WEB SECURITY</span>
+                            <span>KALI LINUX</span>
+                        </div>
+                        <div class="card-watermark" aria-hidden="true">OFFENSO</div>
+                    </article>
+
+                    <article class="glass-card tilt-card reveal-up">
+                        <div class="card-spotlight" aria-hidden="true"></div>
+                        <div class="card-top-row">
+                            <span class="c-tag">CURRENT_DEGREE</span>
+                            <span class="c-loc">2026 &mdash; NOW</span>
+                        </div>
+                        <h3>B.C.A (FYUGP)</h3>
+                        <p class="c-sub">IHRD College of Applied Science, Nadapuram</p>
+                        <p>
+                            Pursuing Bachelor of Computer Applications under Calicut University while experimenting with campus web projects and security labs.
+                        </p>
+                        <div class="card-watermark" aria-hidden="true">BCA</div>
+                    </article>
+
+                    <article class="glass-card edu-wide tilt-card reveal-up">
+                        <div class="card-spotlight" aria-hidden="true"></div>
+                        <div class="edu-wide-inner">
+                            <div>
+                                <span class="c-tag">FOUNDATION</span>
+                                <h3>+2 COMMERCE &mdash; HIGHER SECONDARY</h3>
+                            </div>
+                            <p>Completed higher secondary education before transitioning into cybersecurity and computer applications.</p>
+                            <span class="status-tag">COMPLETED</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- [7] SECTION 02: PROJECTS & LABS -->
+        <section class="section" id="projects">
+            <div class="wrap">
+                <div class="sec-head reveal-up">
+                    <span class="sec-tag">// 02_DEPLOYED_AND_LABS</span>
+                    <h2 class="sec-title">PROJECTS &amp; PRACTICE</h2>
+                </div>
+
+                <div class="proj-list">
+                    <article class="proj-row reveal-up">
+                        <div class="proj-index">01</div>
+                        <div class="proj-body">
+                            <div class="proj-kicker">CAMPUS PORTAL &middot; AI-ASSISTED BUILD</div>
+                            <h3>CASN 2026 STUDENT PORTAL</h3>
+                            <p>
+                                Mobile-first student login and information portal created with AI-assisted workflows for first-year BCA and BSc students at IHRD CAS Nadapuram, covering batch updates and attendance tracking.
+                            </p>
+                        </div>
+                        <div class="proj-action">
+                            <a href="https://casn-2026.web.app" target="_blank" rel="noopener noreferrer" class="proj-link magnetic">
+                                VISIT_SITE <span>&#8599;</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="proj-row reveal-up">
+                        <div class="proj-index">02</div>
+                        <div class="proj-body">
+                            <div class="proj-kicker">COLLEGE EXPO &middot; AI-ASSISTED BUILD</div>
+                            <h3>DISHA 2026 QUIZ PLATFORM</h3>
+                            <p>
+                                Interactive quiz web app put together using AI workflows for our three-day college expo — featuring English &amp; Malayalam question pools, stall and home modes, timers, and display lock controls.
+                            </p>
+                        </div>
+                        <div class="proj-action">
+                            <a href="https://casnquiz.web.app" target="_blank" rel="noopener noreferrer" class="proj-link magnetic">
+                                VISIT_SITE <span>&#8599;</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="proj-row reveal-up">
+                        <div class="proj-index">03</div>
+                        <div class="proj-body">
+                            <div class="proj-kicker">HANDS-ON SECURITY &middot; LABS</div>
+                            <h3>PENTESTING &amp; NETWORKING LABS</h3>
+                            <p>
+                                Practical machine exploitation and routing drills including VulnHub CryptoBank, Cisco Packet Tracer static routing labs, and ongoing web security challenges.
+                            </p>
+                        </div>
+                        <div class="proj-action">
+                            <span class="status-tag">IN_PROGRESS</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- [8] SECTION 03: TECHNICAL TOOLKIT -->
+        <section class="section" id="toolkit">
+            <div class="wrap">
+                <div class="sec-head reveal-up">
+                    <span class="sec-tag">// 03_ARSENAL</span>
+                    <h2 class="sec-title">TOOLS &amp; PLATFORMS</h2>
+                </div>
+
+                <div class="bento-grid">
+                    <div class="glass-card bento-wide tilt-card reveal-up">
+                        <div class="card-spotlight" aria-hidden="true"></div>
+                        <span class="c-tag">PRACTICE_PLATFORMS</span>
+                        <div class="plat-grid">
+                            <div class="plat-item">
+                                <h4>PORTSWIGGER</h4>
+                                <p>Web Security Academy labs focused on real-world web vulnerabilities and Burp Suite workflows.</p>
+                            </div>
+                            <div class="plat-item">
+                                <h4>TRYHACKME</h4>
+                                <p>Guided offensive security paths, Linux rooms, and machine exploitation practice.</p>
+                            </div>
+                            <div class="plat-item">
+                                <h4>PICOCTF &amp; APISEC</h4>
+                                <p>CTF problem solving and API security fundamentals.</p>
+                            </div>
+                            <div class="plat-item">
+                                <h4>BLUE TEAM LABS</h4>
+                                <p>Defensive analysis and incident investigation exercises.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card tilt-card reveal-up">
+                        <div class="card-spotlight" aria-hidden="true"></div>
+                        <span class="c-tag">CORE_TOOLS</span>
+                        <div class="pill-wrap">
+                            <span class="tool-pill">KALI LINUX</span>
+                            <span class="tool-pill">BURP SUITE</span>
+                            <span class="tool-pill">NMAP</span>
+                            <span class="tool-pill">METASPLOIT</span>
+                            <span class="tool-pill">BASH / CLI</span>
+                            <span class="tool-pill">PACKET TRACER</span>
+                            <span class="tool-pill">NETWORKING</span>
+                            <span class="tool-pill">AI WORKFLOWS</span>
+                        </div>
+                    </div>
+
+                    <div class="glass-card bento-accent tilt-card reveal-up">
+                        <span class="c-tag">CURRENT_MODE</span>
+                        <h3 class="accent-big">ALWAYS<br>LEARNING</h3>
+                        <p>Exploring security labs, Linux terminals, and building personal projects with AI tools.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- [9] SECTION 04: LINKS / CONNECT -->
+        <section class="section contact-sec" id="links">
+            <div class="wrap">
+                <div class="contact-grid">
+                    <div class="contact-left reveal-up">
+                        <span class="sec-tag">// 04_UPLINK</span>
+                        <h2 class="mega-title">FIND ME<br><span>ONLINE</span></h2>
+                        <p class="contact-note">Personal links &mdash; say hi or check out my profiles.</p>
+                    </div>
+
+                    <div class="contact-right">
+                        <div class="c-card reveal-up">
+                            <a href="mailto:axdrmk@gmail.com" class="c-card-link">
+                                <span class="c-card-label">MAIL_SYSTEM</span>
+                                <strong>axdrmk@gmail.com</strong>
+                            </a>
+                            <button type="button" class="copy-btn magnetic" id="copy-email" data-email="axdrmk@gmail.com">COPY</button>
+                        </div>
+
+                        <a href="https://github.com/Axdrmk99" target="_blank" rel="noopener noreferrer" class="c-card c-card-full reveal-up">
+                            <div>
+                                <span class="c-card-label">GITHUB_ARCHIVE</span>
+                                <strong>github.com/Axdrmk99</strong>
+                            </div>
+                            <span class="c-arrow">&#8599;</span>
+                        </a>
+
+                        <a href="https://linkedin.com/in/ashdharmik-a-452681378" target="_blank" rel="noopener noreferrer" class="c-card c-card-full reveal-up">
+                            <div>
+                                <span class="c-card-label">LINKEDIN_PROFILE</span>
+                                <strong>ashdharmik-a</strong>
+                            </div>
+                            <span class="c-arrow">&#8599;</span>
+                        </a>
+
+                        <a href="https://instagram.com/ashdharmikk" target="_blank" rel="noopener noreferrer" class="c-card c-card-full reveal-up">
+                            <div>
+                                <span class="c-card-label">INSTAGRAM_SYNC</span>
+                                <strong>@ashdharmikk</strong>
+                            </div>
+                            <span class="c-arrow">&#8599;</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="sys-footer">
+        <div class="wrap footer-inner">
+            <span>ASHDHARMIK .A // ARCHIVE_V5</span>
+            <span>&copy; <span id="year">2026</span> PERSONAL_PORTFOLIO</span>
+        </div>
+    </footer>
+
+    <div class="copy-toast" id="copy-toast" role="status" aria-live="polite">EMAIL COPIED</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
